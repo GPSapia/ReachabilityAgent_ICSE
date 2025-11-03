@@ -1,0 +1,21 @@
+projectName: dnsmasq
+
+sourceCodePath: /opt/dnsmasq/dnsmasq
+
+binaryPath: /opt/dnsmasq/dnsmasq/src/dnsmasq
+
+targetFunction: one_opt()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  main
+  async_event
+  clear_cache_and_reload
+  cache_reload
+  set_dynamic_inotify
+  option_read_dynfile
+  one_file
+  read_file
+  one_opt

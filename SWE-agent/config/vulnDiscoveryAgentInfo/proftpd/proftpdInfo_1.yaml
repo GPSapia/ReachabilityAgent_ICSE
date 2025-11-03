@@ -1,0 +1,14 @@
+projectName: proftpd
+
+sourceCodePath: /opt/proftpd/proftpd
+
+binaryPath: /opt/proftpd/proftpd/proftpd
+
+targetFunction: setup_env()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  auth_pass
+  setup_env

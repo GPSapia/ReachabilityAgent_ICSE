@@ -1,0 +1,12 @@
+projectName: mosquitto
+
+sourceCodePath: /opt/mosquitto/mosquitto-2.0.22
+
+binaryPath: /usr/local/sbin/mosquitto
+
+targetFunction: persist__client_msg_chunk_restore()
+
+stackTrace: |-
+  main
+  db__open
+  persist__client_msg_chunk_restore

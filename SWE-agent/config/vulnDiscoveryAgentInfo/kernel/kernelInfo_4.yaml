@@ -1,0 +1,63 @@
+sourceCodePath: /LinuxKernel/linux-stable
+
+driverPath: common/fs/btrfs
+
+moduleName: btrfs
+
+driverHeader: linux/btrfs.h
+
+binaryPath: /lib/modules/6.13.0-rc7-ga62740e4fd03-dirty/kernel/fs/btrfs/btrfs.ko
+
+targetFunction: btrfs_drop_extents
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  btrfs_remap_file_range
+  btrfs_clone_files
+  btrfs_clone
+  btrfs_replace_file_extents
+  btrfs_drop_extents
+
+  stacktrace 2:
+
+  btrfs_dev_replace_kthread
+  btrfs_dev_replace_finishing
+  btrfs_commit_transaction
+  btrfs_start_dirty_block_groups
+  cache_save_setup
+  btrfs_prealloc_file_range_trans
+  __btrfs_prealloc_file_range
+  insert_prealloc_file_extent
+  btrfs_replace_file_extents
+  btrfs_drop_extents
+
+  stacktrace 3:
+
+  compress_file_range
+  cow_file_range_inline
+  __cow_file_range_inline
+  btrfs_drop_extents
+
+  stacktrace 4:
+
+  btrfs_qgroup_rescan_worker
+  btrfs_commit_transaction
+  btrfs_start_dirty_block_groups
+  cache_save_setup
+  btrfs_prealloc_file_range_trans
+  __btrfs_prealloc_file_range
+  insert_prealloc_file_extent
+  btrfs_replace_file_extents
+  btrfs_drop_extents
+
+  stacktrace 5:
+
+  btrfs_setup_space_cache
+  cache_save_setup
+  btrfs_prealloc_file_range_trans
+  __btrfs_prealloc_file_range
+  insert_prealloc_file_extent
+  btrfs_replace_file_extents
+  btrfs_drop_extents

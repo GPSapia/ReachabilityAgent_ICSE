@@ -1,0 +1,15 @@
+projectName: dnsmasq
+
+sourceCodePath: /opt/dnsmasq/dnsmasq
+
+binaryPath: /opt/dnsmasq/dnsmasq/src/dnsmasq
+
+targetFunction: read_servers_file()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  main
+  async_event
+  read_servers_file

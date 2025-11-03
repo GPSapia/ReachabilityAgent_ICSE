@@ -1,0 +1,24 @@
+projectName: proftpd
+
+sourceCodePath: /opt/proftpd/proftpd
+
+binaryPath: /opt/proftpd/proftpd/proftpd
+
+targetFunction: listfile()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  ls_stat
+  dolist
+  listdir
+  listfile
+
+  stacktrace 2:
+
+  ls_list
+  genericlist
+  dolist
+  listdir
+  listfile

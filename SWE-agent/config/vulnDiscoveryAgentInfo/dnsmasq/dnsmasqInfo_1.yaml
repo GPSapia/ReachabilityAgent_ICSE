@@ -1,0 +1,15 @@
+projectName: dnsmasq
+
+sourceCodePath: /opt/dnsmasq/dnsmasq
+
+binaryPath: /opt/dnsmasq/dnsmasq/src/dnsmasq
+
+targetFunction: dhcp_reply()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  main
+  dhcp_packet
+  dhcp_reply

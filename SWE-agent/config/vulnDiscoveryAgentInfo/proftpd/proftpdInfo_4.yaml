@@ -1,0 +1,58 @@
+projectName: proftpd
+
+sourceCodePath: /opt/proftpd/proftpd
+
+binaryPath: /opt/proftpd/proftpd/proftpd
+
+targetFunction: tpl_map_va()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  ban_handle_ban
+  ban_list_add
+  ban_cache_entry_set
+  ban_cache_entry_encode_tpl
+  tpl_map
+  tpl_map_va
+
+  stacktrace 2:
+
+  ban_post_pass
+  ban_handle_event
+  ban_list_add
+  ban_cache_entry_set
+  ban_cache_entry_encode_tpl
+  tpl_map
+  tpl_map_va
+
+  stacktrace 3:
+
+  ban_maxloginattemptsfromuser_ev
+  ban_handle_event
+  ban_list_add
+  ban_cache_entry_set
+  ban_cache_entry_encode_tpl
+  tpl_map
+  tpl_map_va
+
+  stacktrace 4:
+
+  ban_maxclientsperclass_ev
+  ban_handle_event
+  ban_list_add
+  ban_cache_entry_set
+  ban_cache_entry_encode_tpl
+  tpl_map
+  tpl_map_va
+
+  stacktrace 5:
+
+  ban_badprotocol_ev
+  ban_handle_event
+  ban_list_add
+  ban_cache_entry_set
+  ban_cache_entry_encode_tpl
+  tpl_map
+  tpl_map_va

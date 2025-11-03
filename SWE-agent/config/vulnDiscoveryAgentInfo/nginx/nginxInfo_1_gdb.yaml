@@ -1,0 +1,7 @@
+projectName: nginx
+
+sourceCodePath: /opt/nginx/nginx-1.26.2
+
+binaryPath: /usr/local/nginx/sbin/nginx
+
+targetFunction: ngx_http_parse_request_line

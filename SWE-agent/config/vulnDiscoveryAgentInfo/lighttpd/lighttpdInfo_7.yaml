@@ -1,0 +1,68 @@
+projectName: lighttpd
+
+sourceCodePath: /opt/lighthttpd/lighttpd1.4
+
+binaryPath: /usr/local/sbin/lighttpd
+
+targetFunction: http_request_header_line_invalid()
+
+stackTrace: |-
+
+  mod_wstunnel_check_extension
+  gw_handle_trigger
+  gw_handle_trigger_exts
+  gw_handle_trigger_host
+  gw_handle_trigger_host_timeouts
+  gw_handle_trigger_hctx_timeout
+  gw_write_error
+  gw_recv_response
+  http_response_read
+  http_response_append_buffer
+  http_chunk_decode_append_buffer
+  http_chunk_decode_append_data
+  http_chunk_decode_append_trailers
+  http_request_trailers_check
+  http_request_header_line_invalid
+
+  and
+
+  network_server_handle_fdevent
+  connection_state_machine
+  connection_state_machine_loop
+  h1_recv_headers
+  http_request_headers_process
+  http_request_parse_hoff
+  http_request_parse
+  http_request_header_line_invalid
+
+  and
+
+  gw_handle_subrequest
+  gw_process_fdevent
+  gw_recv_response
+  http_response_read
+  http_response_append_buffer
+  http_chunk_decode_append_buffer
+  http_chunk_decode_append_data
+  http_chunk_decode_append_trailers
+  http_request_trailers_check
+  http_request_header_line_invalid
+
+  and
+
+  connection_state_machine_loop
+  h1_recv_headers
+  http_request_headers_process
+  http_request_parse_hoff
+  http_request_parse
+  http_request_header_line_invalid
+
+  and
+
+  h2_process_streams
+  h2_parse_frames
+  h2_recv_headers
+  h2_parse_headers_frame
+  http_request_headers_process_h2
+  http_request_parse
+  http_request_header_line_invalid

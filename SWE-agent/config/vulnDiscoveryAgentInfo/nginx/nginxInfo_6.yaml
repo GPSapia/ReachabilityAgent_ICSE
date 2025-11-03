@@ -1,0 +1,11 @@
+projectName: nginx
+
+sourceCodePath: /opt/nginx/nginx-1.26.2
+
+binaryPath: /usr/local/nginx/sbin/nginx
+
+targetFunction: ngx_http_image_process()
+
+stackTrace: |-
+  ngx_http_image_body_filter
+  ngx_http_image_process

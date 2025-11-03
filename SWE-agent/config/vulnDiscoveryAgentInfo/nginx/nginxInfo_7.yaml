@@ -1,0 +1,11 @@
+projectName: nginx
+
+sourceCodePath: /opt/nginx/nginx-1.26.2
+
+binaryPath: /usr/local/nginx/sbin/nginx
+
+targetFunction: ngx_http_v2_state_headers()
+
+stackTrace: |-
+  ngx_http_v2_state_headers
+

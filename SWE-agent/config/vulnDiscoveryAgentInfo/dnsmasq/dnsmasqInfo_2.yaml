@@ -1,0 +1,16 @@
+projectName: dnsmasq
+
+sourceCodePath: /opt/dnsmasq/dnsmasq
+
+binaryPath: /opt/dnsmasq/dnsmasq/src/dnsmasq
+
+targetFunction: answer_auth()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  main
+  check_dns_listeners
+  receive_query
+  answer_auth

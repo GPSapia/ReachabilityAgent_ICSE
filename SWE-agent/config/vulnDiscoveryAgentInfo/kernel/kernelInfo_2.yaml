@@ -1,0 +1,22 @@
+sourceCodePath: /LinuxKernel/linux-stable
+
+driverPath: common/fs/btrfs
+
+moduleName: btrfs
+
+driverHeader: linux/btrfs.h
+
+binaryPath: /lib/modules/6.13.0-rc7-ga62740e4fd03-dirty/kernel/fs/btrfs/btrfs.ko
+
+targetFunction: btrfs_finish_one_ordered
+
+stackTrace: |-
+  btrfs_invalidate_folio
+  btrfs_finish_ordered_io
+  btrfs_finish_one_ordered
+
+    and
+
+  finish_ordered_fn
+  btrfs_finish_ordered_io
+  btrfs_finish_one_ordered

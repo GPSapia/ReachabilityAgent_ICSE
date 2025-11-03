@@ -1,0 +1,11 @@
+sourceCodePath: /LinuxKernel/linux-stable
+
+driverPath: common/fs/btrfs
+
+moduleName: btrfs
+
+driverHeader: linux/btrfs.h
+
+binaryPath: /lib/modules/6.13.0-rc7-ga62740e4fd03-dirty/kernel/fs/btrfs/btrfs.ko
+
+targetFunction: __btrfs_free_extent

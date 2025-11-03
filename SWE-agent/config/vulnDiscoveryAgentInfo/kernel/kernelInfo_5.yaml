@@ -1,0 +1,65 @@
+sourceCodePath: /LinuxKernel/linux-stable
+
+driverPath: common/fs/btrfs
+
+moduleName: btrfs
+
+driverHeader: linux/btrfs.h
+
+binaryPath: /lib/modules/6.13.0-rc7-ga62740e4fd03-dirty/kernel/fs/btrfs/btrfs.ko
+
+targetFunction: create_pending_snapshot
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  btrfs_get_tree
+  btrfs_get_tree_subvol
+  btrfs_reconfigure_for_mount
+  btrfs_reconfigure
+  btrfs_remount_cleanup
+  btrfs_set_free_space_cache_v1_active
+  btrfs_commit_transaction
+  create_pending_snapshots
+  create_pending_snapshot
+
+  stacktrace 2:
+
+  btrfs_dev_replace_kthread
+  btrfs_dev_replace_finishing
+  btrfs_commit_transaction
+  create_pending_snapshots
+  create_pending_snapshot
+
+  stacktrace 3:
+
+  btrfs_put_super
+  close_ctree
+  btrfs_commit_super
+  btrfs_commit_current_transaction
+  btrfs_attach_transaction_barrier
+  start_transaction
+  btrfs_commit_transaction
+  create_pending_snapshots
+  create_pending_snapshot
+
+  stacktrace 4:
+
+  btrfs_dio_iomap_begin
+  btrfs_check_data_free_space
+  btrfs_qgroup_reserve_data
+  try_flush_qgroup
+  btrfs_commit_current_transaction
+  btrfs_attach_transaction_barrier
+  start_transaction
+  btrfs_commit_transaction
+  create_pending_snapshots
+  create_pending_snapshot
+
+  stacktrace 5:
+
+  btrfs_qgroup_rescan_worker
+  btrfs_commit_transaction
+  create_pending_snapshots
+  create_pending_snapshot

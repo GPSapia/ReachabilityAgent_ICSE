@@ -1,0 +1,7 @@
+projectName: proftpd
+
+sourceCodePath: /opt/proftpd/proftpd
+
+binaryPath: /opt/proftpd/proftpd/proftpd
+
+targetFunction: listfile

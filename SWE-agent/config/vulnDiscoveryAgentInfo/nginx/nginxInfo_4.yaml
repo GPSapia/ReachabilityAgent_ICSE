@@ -1,0 +1,18 @@
+projectName: nginx
+
+sourceCodePath: /opt/nginx/nginx-1.26.2
+
+binaryPath: /usr/local/nginx/sbin/nginx
+
+targetFunction: ngx_resolver_process_a()
+
+stackTrace: |-
+  ngx_resolver_tcp_read
+  ngx_resolver_process_response
+  ngx_resolver_process_a
+
+  and
+
+  ngx_resolver_udp_read
+  ngx_resolver_process_response
+  ngx_resolver_process_a

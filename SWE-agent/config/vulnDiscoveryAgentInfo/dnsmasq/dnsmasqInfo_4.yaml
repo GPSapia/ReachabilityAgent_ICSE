@@ -1,0 +1,17 @@
+projectName: dnsmasq
+
+sourceCodePath: /opt/dnsmasq/dnsmasq
+
+binaryPath: /opt/dnsmasq/dnsmasq/src/dnsmasq
+
+targetFunction: dhcp6_no_relay()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  main
+  dhcp6_packet
+  dhcp6_reply
+  dhcp6_maybe_relay
+  dhcp6_no_relay

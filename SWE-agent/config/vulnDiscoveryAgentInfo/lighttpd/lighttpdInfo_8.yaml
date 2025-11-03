@@ -1,0 +1,59 @@
+projectName: lighttpd
+
+sourceCodePath: /opt/lighthttpd/lighttpd1.4
+
+binaryPath: /usr/local/sbin/lighttpd
+
+targetFunction: log_debug()
+
+stackTrace: |-
+
+  mod_wstunnel_check_extension
+  gw_check_extension
+  gw_host_get
+  gw_proc_spawn
+  gw_spawn_connection
+  log_debug
+
+  and
+
+  network_server_handle_fdevent
+  connection_state_machine
+  connection_state_machine_loop
+  h1_recv_headers
+  http_request_headers_process
+  http_request_parse_hoff
+  http_request_parse
+  http_request_header_line_invalid
+  log_debug
+
+  and
+
+  gw_handle_subrequest
+  gw_process_fdevent
+  gw_backend_error
+  gw_connection_close
+  gw_backend_close
+  gw_proc_release
+  log_debug
+
+  and
+
+  connection_state_machine_loop
+  h1_recv_headers
+  http_request_headers_process
+  http_request_parse_hoff
+  http_request_parse
+  http_request_header_line_invalid
+  log_debug
+
+  and
+
+  h2_process_streams
+  h2_parse_frames
+  h2_recv_headers
+  h2_parse_headers_frame
+  http_request_headers_process_h2
+  http_request_parse
+  http_request_header_line_invalid
+  log_debug

@@ -1,0 +1,12 @@
+projectName: mosquitto
+
+sourceCodePath: /opt/mosquitto/mosquitto-2.0.22
+
+binaryPath: /usr/local/sbin/mosquitto
+
+targetFunction: mosquitto_security_apply()
+
+stackTrace: |-
+  main
+  mosquitto_main_loop
+  mosquitto_security_apply

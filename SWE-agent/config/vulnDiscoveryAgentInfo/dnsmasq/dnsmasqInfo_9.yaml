@@ -1,0 +1,16 @@
+projectName: dnsmasq
+
+sourceCodePath: /opt/dnsmasq/dnsmasq
+
+binaryPath: /opt/dnsmasq/dnsmasq/src/dnsmasq
+
+targetFunction: reread_dhcp()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  main
+  async_event
+  clear_cache_and_reload
+  reread_dhcp

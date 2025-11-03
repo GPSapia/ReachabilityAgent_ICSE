@@ -1,0 +1,50 @@
+projectName: lighttpd
+
+sourceCodePath: /opt/lighthttpd/lighttpd1.4
+
+binaryPath: /usr/local/sbin/lighttpd
+
+targetFunction: log_va_list()
+
+stackTrace: |-
+
+  mod_wstunnel_check_extension
+  gw_check_extension
+  gw_host_get
+  gw_proc_spawn
+  gw_proc_sockaddr_init
+  sock_addr_from_str_hints
+  log_error
+  log_va_list
+
+  network_server_handle_fdevent
+  connection_accepted
+  connection_close
+  fdevent_fdnode_event_del
+  fdevent_fdnode_event_unsetter
+  fdevent_fdnode_event_unsetter_retry
+  log_perror
+  log_va_list
+
+  gw_handle_subrequest
+  fdevent_fdnode_event_add
+  fdevent_fdnode_event_setter
+  fdevent_fdnode_event_setter_retry
+  log_perror
+  log_va_list
+
+  connection_state_machine_loop
+  connection_handle_close_state
+  connection_close
+  fdevent_fdnode_event_del
+  fdevent_fdnode_event_unsetter
+  fdevent_fdnode_event_unsetter_retry
+  log_perror
+  log_va_list
+
+  h2_process_streams
+  h2_parse_frames
+  h2_recv_continuation
+  log_error
+  log_va_list
+

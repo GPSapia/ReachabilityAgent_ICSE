@@ -1,0 +1,23 @@
+projectName: proftpd
+
+sourceCodePath: /opt/proftpd/proftpd
+
+binaryPath: /opt/proftpd/proftpd/proftpd
+
+targetFunction: resolve_logfmt_id()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  log_xfer_stalled_ev
+  log_any
+  log_event
+  pr_jot_resolve_logfmt
+  resolve_meta
+  resolve_logfmt_id
+
+  stacktrace 2:
+
+  pr_jot_resolve_logfmt_id
+  resolve_logfmt_id

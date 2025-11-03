@@ -1,0 +1,25 @@
+sourceCodePath: /LinuxKernel/linux-stable
+
+driverPath: common/fs/btrfs
+
+moduleName: btrfs
+
+driverHeader: linux/btrfs.h
+
+binaryPath: /lib/modules/6.13.0-rc7-ga62740e4fd03-dirty/kernel/fs/btrfs/btrfs.ko
+
+targetFunction: __btrfs_free_extent
+
+stackTrace: |-
+  btrfs_write_dirty_block_groups
+  btrfs_run_delayed_refs
+  __btrfs_run_delayed_refs
+  btrfs_run_delayed_refs_for_head
+  run_one_delayed_ref
+  run_delayed_data_ref
+  __btrfs_free_extent
+
+    and
+
+  run_delayed_tree_ref
+  __btrfs_free_extent

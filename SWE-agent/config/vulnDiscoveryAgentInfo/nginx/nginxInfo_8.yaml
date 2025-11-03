@@ -1,0 +1,13 @@
+projectName: nginx
+
+sourceCodePath: /opt/nginx/nginx-1.26.2
+
+binaryPath: /usr/local/nginx/sbin/nginx
+
+targetFunction: ngx_proxy_protocol_read()
+
+stackTrace: |-
+  ngx_http_ssl_handshake
+  ngx_http_ssl_handshake_handler
+  ngx_http_wait_request_handler
+  ngx_proxy_protocol_read

@@ -1,0 +1,10 @@
+projectName: nginx
+
+sourceCodePath: /opt/nginx/nginx-1.26.2
+
+binaryPath: /usr/local/nginx/sbin/nginx
+
+targetFunction: ngx_http_upstream_ssl_init_connection()
+
+stackTrace: |-
+  ngx_http_upstream_send_request_handler

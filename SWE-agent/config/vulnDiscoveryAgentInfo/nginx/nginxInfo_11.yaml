@@ -1,0 +1,40 @@
+projectName: nginx
+
+sourceCodePath: /opt/nginx/nginx-1.26.2
+
+binaryPath: /usr/local/nginx/sbin/nginx
+
+targetFunction: ngx_http_upstream_ssl_init_connection()
+
+stackTrace: |-
+  ngx_http_memcached_handler
+  ngx_http_upstream_init
+  ngx_http_upstream_init_request
+  ngx_http_upstream_connect
+  ngx_http_upstream_ssl_init_connection
+
+  ngx_http_upstream_resolve_handler
+  ngx_http_upstream_connect
+  ngx_http_upstream_ssl_init_connection
+
+  ngx_http_upstream_send_request_handler
+  ngx_http_upstream_next
+  ngx_http_upstream_connect
+  ngx_http_upstream_ssl_init_connection
+
+  ngx_http_upstream_ssl_handshake_handler
+  ngx_http_upstream_ssl_handshake
+  ngx_http_upstream_next
+  ngx_http_upstream_connect
+  ngx_http_upstream_ssl_init_connection
+
+  ngx_http_upstream_read_request_handler
+  ngx_http_upstream_send_request
+  ngx_http_upstream_next
+  ngx_http_upstream_connect
+  ngx_http_upstream_ssl_init_connection
+
+  ngx_http_upstream_test_next
+  ngx_http_upstream_next
+  ngx_http_upstream_connect
+  ngx_http_upstream_ssl_init_connection

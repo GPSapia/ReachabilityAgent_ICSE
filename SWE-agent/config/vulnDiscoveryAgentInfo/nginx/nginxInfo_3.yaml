@@ -1,0 +1,69 @@
+projectName: nginx
+
+sourceCodePath: /opt/nginx/nginx-1.26.2
+
+binaryPath: /usr/local/nginx/sbin/nginx
+
+targetFunction: ngx_ssl_connection_error()
+
+stackTrace: |-
+  ngx_http_memcached_handler
+  ngx_http_upstream_create
+  ngx_http_upstream_cleanup
+  ngx_http_upstream_finalize_request
+  ngx_http_finalize_request
+  ngx_http_finalize_connection
+  ngx_http_close_request
+  ngx_http_close_connection
+  ngx_ssl_shutdown
+  ngx_ssl_connection_error
+
+    and
+
+  ngx_http_upstream_resolve_handler
+  ngx_http_upstream_connect
+  ngx_http_upstream_finalize_request
+  ngx_http_finalize_request
+  ngx_http_finalize_connection
+  ngx_http_close_request
+  ngx_http_close_connection
+  ngx_ssl_shutdown
+  ngx_ssl_connection_error
+
+    and
+
+  ngx_http_upstream_send_request_handler
+  ngx_http_upstream_next
+  ngx_http_upstream_cache_send
+  ngx_http_upstream_process_headers
+  ngx_http_finalize_request
+  ngx_http_finalize_connection
+  ngx_http_close_request
+  ngx_http_close_connection
+  ngx_ssl_shutdown
+  ngx_ssl_connection_error
+
+    and
+
+  ngx_http_upstream_ssl_handshake_handler
+  ngx_http_upstream_ssl_handshake
+  ngx_http_upstream_next
+  ngx_http_upstream_cache_send
+  ngx_http_upstream_process_headers
+  ngx_http_finalize_request
+  ngx_http_finalize_connection
+  ngx_http_close_request
+  ngx_http_close_connection
+  ngx_ssl_shutdown
+  ngx_ssl_connection_error
+
+    and
+
+  ngx_http_upstream_read_request_handler
+  ngx_http_upstream_finalize_request
+  ngx_http_finalize_request
+  ngx_http_finalize_connection
+  ngx_http_close_request
+  ngx_http_close_connection
+  ngx_ssl_shutdown
+  ngx_ssl_connection_error

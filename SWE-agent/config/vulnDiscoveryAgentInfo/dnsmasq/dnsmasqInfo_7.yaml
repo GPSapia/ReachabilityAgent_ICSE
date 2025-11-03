@@ -1,0 +1,15 @@
+projectName: dnsmasq
+
+sourceCodePath: /opt/dnsmasq/dnsmasq
+
+binaryPath: /opt/dnsmasq/dnsmasq/src/dnsmasq
+
+targetFunction: poll_resolv()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  main
+  async_event
+  poll_resolv

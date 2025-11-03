@@ -1,0 +1,22 @@
+{
+    "root": "/opt/afllive/afllive_mod",
+    "typeinfo_file": "/tmp/typeinfo.json",
+    "targets": ["hook"],
+    "constraints": {
+        "hook": [
+            {
+                "lhs": 0,
+                "rhs": 1,
+                "rel": "eq"
+            },
+            {
+                "lhs": 1,
+                "rhs": {
+                    "constant": 1547
+                },
+                "rel": "le"
+            }
+        ]
+    },
+    "max_millis": 5
+}

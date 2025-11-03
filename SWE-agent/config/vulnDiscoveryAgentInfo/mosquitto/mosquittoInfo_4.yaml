@@ -1,0 +1,17 @@
+projectName: mosquitto
+
+sourceCodePath: /opt/mosquitto/mosquitto-2.0.22
+
+binaryPath: /usr/local/sbin/mosquitto
+
+targetFunction: handle__connack()
+
+stackTrace: |-
+  main
+  mosquitto_main_loop
+  mux__handle
+  mux_epoll__handle
+  loop_handle_reads_writes
+  packet__read
+  handle__packet
+  handle__connack

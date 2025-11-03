@@ -1,0 +1,41 @@
+projectName: lighttpd
+
+sourceCodePath: /opt/lighthttpd/lighttpd1.4
+
+binaryPath: /usr/local/sbin/lighttpd
+
+targetFunction: http_request_parse_duplicate()
+
+stackTrace: |-
+
+  network_server_handle_fdevent
+  connection_state_machine
+  connection_state_machine_loop
+  h1_recv_headers
+  http_request_headers_process
+  http_request_parse_hoff
+  http_request_parse_headers
+  http_request_parse_single_header
+  http_request_parse_duplicate
+
+  and
+
+  connection_set_fdevent_interest
+  connection_state_machine
+  connection_state_machine_loop
+  h1_recv_headers
+  http_request_headers_process
+  http_request_parse_hoff
+  http_request_parse_headers
+  http_request_parse_single_header
+  http_request_parse_duplicate
+
+  and
+
+  h2_process_streams
+  h2_parse_frames
+  h2_recv_headers
+  h2_parse_headers_frame
+  http_request_parse_header
+  http_request_parse_single_header
+  http_request_parse_duplicate

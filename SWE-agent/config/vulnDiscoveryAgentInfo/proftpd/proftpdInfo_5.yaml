@@ -1,0 +1,20 @@
+projectName: proftpd
+
+sourceCodePath: /opt/proftpd/proftpd
+
+binaryPath: /opt/proftpd/proftpd/proftpd
+
+targetFunction: dolist()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  ls_stat
+  dolist
+
+  stacktrace 2:
+
+  ls_list
+  genericlist
+  dolist

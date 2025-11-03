@@ -1,0 +1,7 @@
+projectName: janus WebRTC server
+
+sourceCodePath: /opt/Janus/janus-gateway
+
+binaryPath: /usr/local/bin/janus
+
+targetFunction: janus_textroom_handle_incoming_request()

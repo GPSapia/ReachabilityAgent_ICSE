@@ -1,0 +1,446 @@
+projectName: janus WebRTC server
+
+sourceCodePath: /opt/Janus/janus-gateway
+
+binaryPath: /usr/local/bin/janus
+
+targetFunction: janus_videoroom_process_synchronous_request()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  janus_videoroom_handle_message
+  janus_videoroom_process_synchronous_request
+
+  stacktrace 2:
+
+  janus_videoroom_handle_admin_message
+  janus_videoroom_process_synchronous_request
+
+  ===============================================================
+
+    Janus version: 1302 (1.3.2)
+    Janus commit: 4aa0cfcb8be788a1625cb1780c068a880d3b4455
+    Compiled on:  Thu Mar 27 20:33:59 UTC 2025
+
+    Logger plugins folder: /usr/local/lib/janus/loggers
+    [WARN] 	Couldn't access logger plugins folder...
+    ---------------------------------------------------
+      Starting Meetecho Janus (WebRTC Server) v1.3.2
+    ---------------------------------------------------
+
+    [janus.jcfg]
+        general: {
+            configs_folder: /usr/local/etc/janus
+            plugins_folder: /usr/local/lib/janus/plugins
+            transports_folder: /usr/local/lib/janus/transports
+            events_folder: /usr/local/lib/janus/events
+            loggers_folder: /usr/local/lib/janus/loggers
+            debug_level: 4
+            admin_secret: janusoverlord
+            protected_folders: [
+                /bin
+                /boot
+                /dev
+                /etc
+                /initrd
+                /lib
+                /lib32
+                /lib64
+                /proc
+                /sbin
+                /sys
+                /usr
+                /var
+                /opt/janus/bin
+                /opt/janus/etc
+                /opt/janus/include
+                /opt/janus/lib
+                /opt/janus/lib32
+                /opt/janus/lib64
+                /opt/janus/sbin
+            ]
+        }
+        certificates: {
+        }
+        media: {
+        }
+        nat: {
+            nice_debug: false
+            ice_ignore_list: vmnet
+        }
+        plugins: {
+        }
+        transports: {
+        }
+        loggers: {
+        }
+        events: {
+        }
+    Checking command line arguments...
+    [janus.jcfg]
+        general: {
+            configs_folder: /usr/local/etc/janus
+            plugins_folder: /usr/local/lib/janus/plugins
+            transports_folder: /usr/local/lib/janus/transports
+            events_folder: /usr/local/lib/janus/events
+            loggers_folder: /usr/local/lib/janus/loggers
+            admin_secret: janusoverlord
+            protected_folders: [
+                /bin
+                /boot
+                /dev
+                /etc
+                /initrd
+                /lib
+                /lib32
+                /lib64
+                /proc
+                /sbin
+                /sys
+                /usr
+                /var
+                /opt/janus/bin
+                /opt/janus/etc
+                /opt/janus/include
+                /opt/janus/lib
+                /opt/janus/lib32
+                /opt/janus/lib64
+                /opt/janus/sbin
+            ]
+            debug_level: 5
+        }
+        certificates: {
+        }
+        media: {
+        }
+        nat: {
+            nice_debug: false
+            ice_ignore_list: vmnet
+        }
+        plugins: {
+        }
+        transports: {
+        }
+        loggers: {
+        }
+        events: {
+        }
+    Debug/log level is 5
+    Debug/log timestamps are disabled
+    Debug/log colors are enabled
+    Adding 'vmnet' to the ICE ignore list...
+    Selecting local IP address...
+    Using 10.0.2.15 as local IP...
+    Token based authentication disabled
+    Initializing recorder code
+    Initializing ICE stuff (Full mode, ICE-TCP candidates disabled, half-trickle, IPv6 support disabled)
+    TURN REST API backend: (disabled)
+    [WARN] Janus is deployed on a private address (10.0.2.15) but you didn't specify any STUN server! Expect trouble if this is supposed to work over the internet and not just in a LAN...
+    Using certificates:
+      (null)
+      (null)
+    Crypto: OpenSSL >= 1.1.0
+    No cert/key specified, autogenerating some...
+    Generating DTLS key / cert
+    Fingerprint of our certificate: 68:C6:BA:DF:76:32:B8:68:F5:80:07:2A:E5:DD:CB:1A:AC:EC:10:D4:24:E3:A1:BF:F3:E8:C3:7A:0E:07:BF:47
+    Joining RTCP thread for RTP forwarders...
+    Sessions watchdog started
+    Event handlers support disabled
+    Joining Janus requests handler thread
+    Plugins folder: /usr/local/lib/janus/plugins
+    Loading plugin 'libjanus_streaming.so'...
+    JANUS Streaming plugin created!
+    Configuration file: /usr/local/etc/janus/janus.plugin.streaming.jcfg
+    [janus.plugin.streaming.jcfg]
+        general: {
+        }
+        rtp-sample: {
+            type: rtp
+            id: 1
+            description: Opus/VP8 live stream coming from external source
+            metadata: You can use this metadata section to put any info you want!
+            audio: true
+            video: true
+            audioport: 5002
+            audiopt: 111
+            audiocodec: opus
+            videoport: 5004
+            videopt: 100
+            videocodec: vp8
+            secret: adminpwd
+        }
+        multistream-test: {
+            type: rtp
+            id: 123
+            description: Multistream test (1 audio, 2 video)
+            metadata: This is an example of a multistream mountpoint: you'll get an audio stream and two video feeds
+            media: [
+                {
+                    type: audio
+                    mid: a
+                    label: Audio stream
+                    port: 5102
+                    pt: 111
+                    codec: opus
+                }
+                {
+                    type: video
+                    mid: v1
+                    label: Video stream #1
+                    port: 5104
+                    pt: 100
+                    codec: vp8
+                }
+                {
+                    type: video
+                    mid: v2
+                    label: Video stream #2
+                    port: 5106
+                    pt: 100
+                    codec: vp8
+                }
+            ]
+            secret: adminpwd
+        }
+        file-live-sample: {
+            type: live
+            id: 2
+            description: a-law file source (radio broadcast)
+            filename: /usr/local/share/janus/streams/radio.alaw
+            audio: true
+            video: false
+            secret: adminpwd
+        }
+        file-ondemand-sample: {
+            type: ondemand
+            id: 3
+            description: mu-law file source (music)
+            filename: /usr/local/share/janus/streams/music.mulaw
+            audio: true
+            video: false
+            secret: adminpwd
+        }
+    Adding Streaming mountpoint 'rtp-sample'
+    Adding Streaming mountpoint 'multistream-test'
+    Starting streaming relay thread
+    Adding Streaming mountpoint 'file-live-sample'
+    Starting streaming relay thread
+    Adding Streaming mountpoint 'file-ondemand-sample'
+    Filesource (live) thread starting...
+    [file-live-sample] Opening file source /usr/local/share/janus/streams/radio.alaw...
+    [file-live-sample] Streaming audio file: /usr/local/share/janus/streams/radio.alaw
+      ::: [1][rtp-sample] Opus/VP8 live stream coming from external source (live, RTP source, public, pin: no pin)
+      ::: [123][multistream-test] Multistream test (1 audio, 2 video) (live, RTP source, public, pin: no pin)
+      ::: [2][file-live-sample] a-law file source (radio broadcast) (live, file source, public, pin: no pin)
+      ::: [3][file-ondemand-sample] mu-law file source (music) (on demand, file source, public, pin: no pin)
+    JANUS Streaming plugin initialized!
+    Joining Streaming handler thread
+      Version: 10 (0.0.10)
+        [janus.plugin.streaming] JANUS Streaming plugin
+        This is a streaming plugin for Janus, allowing WebRTC peers to watch/listen to pre-recorded files or media generated by an external source.
+        Plugin API version: 106
+    Loading plugin 'libjanus_textroom.so'...
+    JANUS TextRoom plugin created!
+    Configuration file: /usr/local/etc/janus/janus.plugin.textroom.jcfg
+    [janus.plugin.textroom.jcfg]
+        general: {
+            json: indented
+        }
+        room-1234: {
+            description: Demo Room
+            secret: adminpwd
+        }
+    Adding TextRoom room 'room-1234'
+    Created TextRoom: 1234 (Demo Room, public, secret: adminpwd, pin: no pin, history: 0 messages)
+      ::: [1234][Demo Room]
+    JANUS TextRoom plugin initialized!
+      Version: 2 (0.0.2)
+        [janus.plugin.textroom] JANUS TextRoom plugin
+        This is a plugin implementing a text-only room for Janus, using DataChannels.
+        Plugin API version: 106
+    Loading plugin 'libjanus_echotest.so'...
+    Joining TextRoom handler thread
+    JANUS EchoTest plugin created!
+    Configuration file: /usr/local/etc/janus/janus.plugin.echotest.jcfg
+    [janus.plugin.echotest.jcfg]
+        general: {
+        }
+    JANUS EchoTest plugin initialized!
+      Version: 7 (0.0.7)
+        [janus.plugin.echotest] JANUS EchoTest plugin
+        This is a trivial EchoTest plugin for Janus, just used to showcase the plugin interface.
+    Joining EchoTest handler thread
+        Plugin API version: 106
+    Loading plugin 'libjanus_nosip.so'...
+    JANUS NoSIP plugin created!
+    Configuration file: /usr/local/etc/janus/janus.plugin.nosip.jcfg
+    [janus.plugin.nosip.jcfg]
+        general: {
+            rtp_port_range: 20000-40000
+        }
+    Binding media address set to [any]...
+    NoSIP RTP/RTCP port range: 20000 -- 40000
+    Local IP set to 10.0.2.15
+    JANUS NoSIP plugin initialized!
+      Version: 1 (0.0.1)
+        [janus.plugin.nosip] JANUS NoSIP plugin
+    Joining NoSIP handler thread
+        This is a simple RTP bridging plugin that leaves signalling details (e.g., SIP) up to the application.
+        Plugin API version: 106
+    Loading plugin 'libjanus_videoroom.so'...
+    JANUS VideoRoom plugin created!
+    Configuration file: /usr/local/etc/janus/janus.plugin.videoroom.jcfg
+    [janus.plugin.videoroom.jcfg]
+        general: {
+        }
+        room-1234: {
+            description: Demo Room
+            secret: adminpwd
+            publishers: 6
+            bitrate: 128000
+            fir_freq: 10
+            record: false
+        }
+    Adding VideoRoom room 'room-1234'
+    Created VideoRoom: 1234 (Demo Room, public, opus/vp8 codecs, secret: adminpwd, pin: no pin, pvtid: optional)
+      ::: [1234][Demo Room] 128000, max 6 publishers, FIR frequency of 10 seconds, opus audio codec(s), vp8 video codec(s)
+    JANUS VideoRoom plugin initialized!
+      Version: 10 (0.0.10)
+        [janus.plugin.videoroom] JANUS VideoRoom plugin
+        This is a plugin implementing a videoconferencing SFU (Selective Forwarding Unit) for Janus, that is an audio/video router.
+        Plugin API version: 106
+    Loading plugin 'libjanus_audiobridge.so'...
+    Joining VideoRoom handler thread
+    JANUS AudioBridge plugin created!
+    Configuration file: /usr/local/etc/janus/janus.plugin.audiobridge.jcfg
+    [janus.plugin.audiobridge.jcfg]
+        general: {
+        }
+        room-1234: {
+            description: Demo Room
+            secret: adminpwd
+            sampling_rate: 16000
+            record: false
+        }
+    [WARN] Denoising via RNNoise NOT supported
+    Local IP set to 10.0.2.15
+    Adding AudioBridge room 'room-1234'
+    Sampling rate for mixing: 16000
+    Created AudioBridge room: 1234 (Demo Room, public, secret: adminpwd, pin: no pin)
+    Audio bridge thread starting...
+    Thread is for mixing room 1234 (Demo Room) at rate 16000...
+      ::: [1234][Demo Room] 16000 (will NOT be recorded)
+    Joining AudioBridge handler thread
+    JANUS AudioBridge plugin initialized!
+      Version: 13 (0.0.13)
+        [janus.plugin.audiobridge] JANUS AudioBridge plugin
+        This is a plugin implementing an audio conference bridge for Janus, mixing Opus streams.
+        Plugin API version: 106
+    Loading plugin 'libjanus_recordplay.so'...
+    JANUS Record&Play plugin created!
+    Configuration file: /usr/local/etc/janus/janus.plugin.recordplay.jcfg
+    [janus.plugin.recordplay.jcfg]
+        general: {
+            path: /usr/local/share/janus/recordings
+        }
+    Updating recordings list in /usr/local/share/janus/recordings
+    Importing recording '1234.nfo'...
+    Pre-parsing file /usr/local/share/janus/recordings/rec-sample-audio.mjr to generate ordered index...
+    This is an old audio recording, assuming Opus
+    Pre-parsing file /usr/local/share/janus/recordings/rec-sample-video.mjr to generate ordered index...
+    This is an old video recording, assuming VP8
+    JANUS Record&Play plugin initialized!
+      Version: 5 (0.0.5)
+        [janus.plugin.recordplay] JANUS Record&Play plugin
+        This is a trivial Record&Play plugin for Janus, to record WebRTC sessions and replay them.
+        Plugin API version: 106
+    Loading plugin 'libjanus_sip.so'...
+    Joining Record&Play handler thread
+    JANUS SIP plugin created!
+    Configuration file: /usr/local/etc/janus/janus.plugin.sip.jcfg
+    [janus.plugin.sip.jcfg]
+        general: {
+            keepalive_interval: 120
+            behind_nat: false
+            register_ttl: 3600
+            rtp_port_range: 20000-40000
+            sip_timer_t1x64: 32000
+        }
+    SIP keep-alive interval set to 120 seconds
+    SIP Timer T1X64 set to 32000 milliseconds
+    SIP registration TTL set to 3600 seconds
+    SIP User-Agent set to Janus WebRTC Server SIP Plugin 0.0.9
+    SIP RTP/RTCP port range: 20000 -- 40000
+    Local IP set to 10.0.2.15
+    Binding media address set to [any]...
+    IP to advertise in SDP: 10.0.2.15
+    JANUS SIP plugin initialized!
+      Version: 9 (0.0.9)
+        [janus.plugin.sip] JANUS SIP plugin
+        This is a simple SIP plugin for Janus, allowing WebRTC peers to register at a SIP server and call SIP user agents through a Janus instance.
+        Plugin API version: 106
+    Loading plugin 'libjanus_videocall.so'...
+    Joining SIP handler thread
+    JANUS VideoCall plugin created!
+    Configuration file: /usr/local/etc/janus/janus.plugin.videocall.jcfg
+    [janus.plugin.videocall.jcfg]
+        general: {
+        }
+    JANUS VideoCall plugin initialized!
+      Version: 6 (0.0.6)
+        [janus.plugin.videocall] JANUS VideoCall plugin
+        This is a simple video call plugin for Janus, allowing two WebRTC peers to call each other through a server.
+        Plugin API version: 106
+    Joining VideoCall handler thread
+    Transport plugins folder: /usr/local/lib/janus/transports
+    Loading transport plugin 'libjanus_pfunix.so'...
+    JANUS Unix Sockets transport plugin created!
+    Configuration file: /usr/local/etc/janus/janus.transport.pfunix.jcfg
+    [janus.transport.pfunix.jcfg]
+        general: {
+            enabled: false
+            json: indented
+        }
+        admin: {
+            admin_enabled: false
+        }
+    Unix Sockets server disabled (Janus API)
+    Unix Sockets server disabled (Admin API)
+    [WARN] No Unix Sockets server started, giving up...
+    [WARN] The 'janus.transport.pfunix' plugin could not be initialized
+    Loading transport plugin 'libjanus_http.so'...
+    JANUS REST (HTTP/HTTPS) transport plugin created!
+    Configuration file: /usr/local/etc/janus/janus.transport.http.jcfg
+    HTTP transport timer started
+    [janus.transport.http.jcfg]
+        general: {
+            json: indented
+            base_path: /janus
+            http: true
+            port: 8088
+            https: false
+        }
+        admin: {
+            admin_base_path: /admin
+            admin_http: false
+            admin_port: 7088
+            admin_https: false
+        }
+        cors: {
+        }
+        certificates: {
+        }
+    Binding to all interfaces for the Janus API HTTP webserver
+    HTTP webserver started (port 8088, /janus path listener)...
+    HTTPS webserver disabled
+    Admin/monitor HTTP webserver disabled
+    Admin/monitor HTTPS webserver disabled
+    JANUS REST (HTTP/HTTPS) transport plugin initialized!
+      Version: 2 (0.0.2)
+        [janus.transport.http] JANUS REST (HTTP/HTTPS) transport plugin
+        This transport plugin adds REST (HTTP/HTTPS) support to the Janus API via libmicrohttpd.
+        Plugin API version: 8
+        Janus API: enabled
+        Admin API: disabled

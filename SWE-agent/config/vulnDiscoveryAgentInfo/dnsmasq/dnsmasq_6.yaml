@@ -1,0 +1,17 @@
+projectName: dnsmasq
+
+sourceCodePath: /opt/dnsmasq/dnsmasq
+
+binaryPath: /opt/dnsmasq/dnsmasq/src/dnsmasq
+
+targetFunction: do_icmp_ping()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  main
+  dhcp_packet
+  dhcp_reply
+  address_allocate
+  do_icmp_ping

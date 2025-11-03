@@ -1,0 +1,11 @@
+projectName: nginx
+
+sourceCodePath: /opt/nginx/nginx-1.26.2
+
+binaryPath: /usr/local/nginx/sbin/nginx
+
+targetFunction: ngx_http_write_filter()
+
+stackTrace: |-
+  ngx_http_header_filter
+  ngx_http_write_filter

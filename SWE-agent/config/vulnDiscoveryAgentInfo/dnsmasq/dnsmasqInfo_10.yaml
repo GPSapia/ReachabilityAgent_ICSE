@@ -1,0 +1,18 @@
+projectName: dnsmasq
+
+sourceCodePath: /opt/dnsmasq/dnsmasq
+
+binaryPath: /opt/dnsmasq/dnsmasq/src/dnsmasq
+
+targetFunction: set_dynamic_inotify()
+
+stackTrace: |-
+
+  stacktrace 1:
+
+  async_event
+  clear_cache_and_reload
+  cache_reload
+  set_dynamic_inotify
+
+

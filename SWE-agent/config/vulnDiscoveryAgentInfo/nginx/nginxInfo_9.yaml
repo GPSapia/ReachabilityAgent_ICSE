@@ -1,0 +1,22 @@
+projectName: nginx
+
+sourceCodePath: /opt/nginx/nginx-1.26.2
+
+binaryPath: /usr/local/nginx/sbin/nginx
+
+targetFunction: ngx_parse_inet6_url()
+
+stackTrace: |-
+  ngx_http_core_listen
+  ngx_parse_url
+  ngx_parse_inet6_url
+
+  ngx_http_proxy_pass
+  ngx_http_upstream_add
+  ngx_parse_url
+  ngx_parse_inet6_url
+
+  ngx_http_grpc_pass
+  ngx_http_upstream_add
+  ngx_parse_url
+  ngx_parse_inet6_url

@@ -1,0 +1,43 @@
+projectName: lighttpd
+
+sourceCodePath: /opt/lighthttpd/lighttpd1.4
+
+binaryPath: /usr/local/sbin/lighttpd
+
+targetFunction: burl_normalize_basic_required()
+
+stackTrace: |-
+
+  network_server_handle_fdevent
+  connection_state_machine
+  connection_state_machine_loop
+  h1_recv_headers
+  http_request_headers_process
+  http_request_parse_hoff
+  http_request_parse
+  http_request_parse_target
+  burl_normalize
+  burl_normalize_basic_required
+
+  and
+
+  connection_state_machine_loop
+  h1_recv_headers
+  http_request_headers_process
+  http_request_parse_hoff
+  http_request_parse
+  http_request_parse_target
+  burl_normalize
+  burl_normalize_basic_required
+
+  and
+
+  h2_process_streams
+  h2_parse_frames
+  h2_recv_headers
+  h2_parse_headers_frame
+  http_request_headers_process_h2
+  http_request_parse
+  http_request_parse_target
+  burl_normalize
+  burl_normalize_basic_required

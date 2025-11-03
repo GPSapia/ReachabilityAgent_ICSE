@@ -1,0 +1,13 @@
+projectName: mosquitto
+
+sourceCodePath: /opt/mosquitto/mosquitto-2.0.22
+
+binaryPath: /usr/local/sbin/mosquitto
+
+targetFunction: persist__sub_chunk_restore()
+
+stackTrace: |-
+  main
+  db__open
+  persist__restore
+  persist__sub_chunk_restore

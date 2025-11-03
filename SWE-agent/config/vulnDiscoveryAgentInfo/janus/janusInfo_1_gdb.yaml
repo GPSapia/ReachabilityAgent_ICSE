@@ -1,0 +1,7 @@
+projectName: janus WebRTC server
+
+sourceCodePath: /opt/Janus/janus-gateway
+
+binaryPath: /usr/local/bin/janus
+
+targetFunction: janus_videoroom_process_synchronous_request()
